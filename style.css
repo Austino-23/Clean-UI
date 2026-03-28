@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: o;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+body{
+    background: darkblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 360px;
+    text-align: center;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+.logo h2{
+    font-weight: 500;
+    color: white;
+}
+.wave{
+    width: 30px;
+    height: 30px;
+    background: linear-gradient(45deg, purple, pink, lightblue);
+    border-radius: 50%;
+}
+
+/* Title */
+h1{
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: darkgray
+}
+/* Inputs */
+input{
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* Password */
+.password-box{
+    position: relative;
+
+}
+.password-box i {
+    position: absolute;
+    right: 12px;
+    top: 14px;
+    cursor: pointer;
+    color: #888;
+}
+
+/* Login button*/
+form button{
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #b0b1b3;
+    color: white;
+    font-size: 15px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+/* Forgot */
+.forgot{
+    margin-top: 12px;
+    font-size: 14px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Divider */
+.divider {
+    display: flex;
+    align-items: center;
+    margin: 20px 0;
+}
+.divider span{
+    flex: 1;
+    height: 1px;
+    background: #ddd;
+}
+.divider p{
+    margin: 0 10px;
+    font-size: 14px;
+    color: #999;
+}
+
+/* Social Buttons */
+.social{
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+/* Individual styles */
+.google {
+background: #fff;
+border: 1px solid #ddd;
+}
+
+.facebook {
+    background: #3b5998;
+    color: white;
+}
+.linkedin {
+    background: #0077b5;
+    color: white;
+}
+
+/* Signup */
+.signup {
+    margin-top: 15px;
+    font-size: 14px;
+}
+.signup a {
+    color: #6caed6;
+    text-decoration: none;
+}
+.signup,p {
+    color: #fff;
+}
